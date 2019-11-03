@@ -20,7 +20,7 @@ In essence we are trying to implement visualisations like these with explanation
 YES! Knowledge in ML is not a prerequisite(read: something that's gonna stop you) from contributing to this project. Though it involves ML, this project is more JavaScript heavy in the sense that you need to get comfortable with visualisation libraries(of your choice) to get it right rather than spending hours to learn ML theory(you will still need a bit of ML though, but you can just refer from online resources or hit up the slack group whose link is at the bottom of this Wiki).
 
 <h3>Resources</h3>
-If you're searching for resources to learn ML, the best way is to randomly YouTube/Google that particular algorithm(some algorithm which is there in the <a href="to-implement">To implement</a> section). 
+If you're searching for resources to learn ML, the best way is to randomly YouTube/Google that particular algorithm(some algorithm which is there in the <a href="#to-implement">To implement</a> section). 
 You can also lookup the algorithm from some online course like the one by AndrewNG on Coursera which is also available in YouTube for free.
 If you're just getting started with ML, it's advisable not to start reading those math books right away. These videos/courses explaining the particular algorithm do a pretty good job and save you a lot of time instead of you having to patiently go through those books with small fonts.
 
